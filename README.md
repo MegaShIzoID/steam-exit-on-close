@@ -1,6 +1,6 @@
 # Steam Exit on Close
 
-[Русский](#русский) · [English](#english) · [Releases](https://github.com/MegaShIzoID/steam-exit-on-close/releases)
+[Русский](#русский) · [English](#english) · [Releases](https://github.com/MegaShIzoID/steam-exit-on-close/releases) · [MIT](LICENSE)
 
 ## Русский
 
@@ -59,3 +59,11 @@ Run these commands from the project root on Windows. The build uses the Windows 
 powershell.exe -NoProfile -File .\build.ps1
 powershell.exe -NoProfile -STA -File .\test.ps1
 ```
+
+## Лицензия · License
+
+© 2026 MegaShIzoID
+
+[Лицензия MIT](LICENSE) разрешает использовать, изменять и распространять утилиту, в том числе в коммерческих целях. Включайте текст лицензии и уведомление об авторских правах во все копии и существенные части программы.
+
+The [MIT License](LICENSE) allows you to use, modify, and distribute the utility, including commercially. Keep the license text and copyright notice with all copies or substantial portions of the software.
